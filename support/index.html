@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grimcast — Support</title>
+<style>
+  :root {
+    --bg: #0f0b08;
+    --panel: #1b140e;
+    --bronze: #a5763b;
+    --gold: #e7c36a;
+    --parchment: #e9dec4;
+    --bone: #f4ead1;
+    --muted: #b8a98a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(ellipse at top, #251a12 0%, var(--bg) 55%, #060403 100%);
+    color: var(--parchment);
+    font: 16px/1.55 Georgia, "Times New Roman", serif;
+    min-height: 100vh;
+    padding: 48px 20px 64px;
+    display: flex;
+    justify-content: center;
+  }
+  main {
+    width: min(680px, 100%);
+  }
+  h1 {
+    font: 700 40px/1.1 "Palatino Linotype", Palatino, Georgia, serif;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: var(--gold);
+    text-shadow: 0 0 14px rgba(231, 195, 106, 0.35);
+    text-align: center;
+    margin: 0 0 6px;
+  }
+  .tagline {
+    text-align: center;
+    color: var(--muted);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-bottom: 40px;
+  }
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--bronze);
+    border-radius: 4px;
+    padding: 26px 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+  }
+  h2 {
+    font: 600 14px/1.2 Georgia, serif;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 0 0 14px;
+  }
+  p { margin: 0 0 10px; }
+  a {
+    color: var(--gold);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(231, 195, 106, 0.4);
+  }
+  a:hover { border-bottom-color: var(--gold); }
+  dl { margin: 0; }
+  dt {
+    color: var(--bone);
+    font-weight: 600;
+    margin-top: 14px;
+  }
+  dt:first-child { margin-top: 0; }
+  dd {
+    margin: 4px 0 0;
+    color: var(--muted);
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 30px;
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Grimcast</h1>
+  <div class="tagline">Support &amp; Contact</div>
+
+  <section class="panel">
+    <h2>Contact</h2>
+    <p>Questions, bug reports, or feature requests are welcome.</p>
+    <p>Email: <a href="mailto:saimcan.sesigur@gmail.com?subject=Grimcast%20Support">saimcan.sesigur@gmail.com</a></p>
+    <p>Response time is typically within a few business days.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Common questions</h2>
+    <dl>
+      <dt>The widget shows "—" instead of a temperature.</dt>
+      <dd>Open the app once so it can fetch a fresh reading. Widgets read a snapshot written by the app; if the app has never run, there is nothing to display.</dd>
+
+      <dt>Location access is denied.</dt>
+      <dd>iOS / iPadOS: Settings &rarr; Grimcast &rarr; Location &rarr; While Using the App.<br>
+          macOS: System Settings &rarr; Privacy &amp; Security &rarr; Location Services &rarr; enable Grimcast. You can also pin a saved waypoint from the sidebar instead of relying on your current location.</dd>
+
+      <dt>Forecast seems stale.</dt>
+      <dd>Pull to refresh on iPhone / iPad, or press the refresh control on Mac. Widgets auto-refresh about every 30 minutes.</dd>
+
+      <dt>Which devices are supported?</dt>
+      <dd>iPhone and iPad on iOS / iPadOS 17 or later, and Mac on macOS Sonoma (14) or later.</dd>
+    </dl>
+  </section>
+
+  <section class="panel">
+    <h2>Privacy</h2>
+    <p>Grimcast does not collect, store, or transmit any personal data. Your location is used on-device to fetch weather from Apple WeatherKit and is never sent to the developer.</p>
+    <p>There are no accounts, no analytics, and no advertising.</p>
+  </section>
+
+  <footer>&copy; 2026 Saimcan Sesigur</footer>
+</main>
+</body>
+</html>
